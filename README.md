@@ -23,6 +23,8 @@ I'm **Adarsh Kumar**, a Software CRM Engineer and Web Developer working on ERP, 
 - 💬 Ask me about **4QT ERP, MIS Reports & Firebase**
 - ⚡ I value detail-oriented, solution-focused work.
 
+[![MindedCode Vortex Banner](./vortex-banner.svg)](https://buildbyadarsh.vercel.app)
+
 ## 🛠️ Technology & Tools
 
 ### ERP, CRM & Data
