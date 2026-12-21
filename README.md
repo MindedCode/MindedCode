@@ -1,9 +1,7 @@
 <div align="center">
   <a href="https://mindedcode.github.io/Adarsh-Portfolio/">
-    <img src="./bhanwar.gif" width="100%" alt="MindedCode — animated blue vortex. Open portfolio." />
+    <img src="./bhanwar.gif" width="100%" alt="MindedCode — Software CRM Engineer, Web Developer, ERP &amp; MIS. Open portfolio." />
   </a>
-  <h1>MindedCode</h1>
-  <p>Software CRM Engineer · Web Developer · ERP &amp; MIS</p>
   <p>
     <a href="https://mindedcode.github.io/Adarsh-Portfolio/">🚀 Portfolio</a>
     &nbsp; · &nbsp;
