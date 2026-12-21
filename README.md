@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://mindedcode.github.io/Adarsh-Portfolio/">
-    <img src="./bhanwar.gif" width="100%" alt="Animated blue vortex. Open portfolio." />
+    <img src="./bhanwar.gif" width="100%" alt="MindedCode — animated blue vortex. Open portfolio." />
   </a>
-  <h1>Adarsh Kumar</h1>
+  <h1>MindedCode</h1>
   <p>Software CRM Engineer · Web Developer · ERP &amp; MIS</p>
   <p>
     <a href="https://mindedcode.github.io/Adarsh-Portfolio/">🚀 Portfolio</a>
@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Adarsh Kumar**, a Software CRM Engineer and Web Developer working on ERP, CRM and web interfaces.
+I'm **MindedCode**, a Software CRM Engineer and Web Developer working on ERP, CRM and web interfaces.
 
 - 🔭 Managing **ERP, CRM & Web UI projects**
 - 🌱 Learning **Advanced Excel, SQL & PostgreSQL**
