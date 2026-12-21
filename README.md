@@ -9,6 +9,8 @@
     &nbsp; · &nbsp;
     <a href="https://github.com/MindedCode?tab=repositories">💻 Repositories</a>
     &nbsp; · &nbsp;
+    <a href="https://buildbyadarsh.vercel.app">🌐 Live site</a>
+    &nbsp; · &nbsp;
     <a href="https://www.buymeacoffee.com/">☕ Buy Me a Coffee</a>
   </p>
 </div>
@@ -23,7 +25,7 @@ I'm **Adarsh Kumar**, a Software CRM Engineer and Web Developer working on ERP, 
 - 💬 Ask me about **4QT ERP, MIS Reports & Firebase**
 - ⚡ I value detail-oriented, solution-focused work.
 
-[![MindedCode Vortex Banner](./vortex-banner.svg)](https://buildbyadarsh.vercel.app)
+<p align="center"><img src="./vortex-banner.svg" width="100%" alt="" /></p>
 
 ## 🛠️ Technology & Tools
 
