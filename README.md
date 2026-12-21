@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://mindedcode.github.io/Adarsh-Portfolio/">
-    <img src="./profile-vortex-animated.gif" width="100%" alt="Adarsh Kumar — Software CRM Engineer and Web Developer. Open portfolio." />
+    <img src="./bhanwar.gif" width="480" alt="Adarsh Kumar — Software CRM Engineer and Web Developer. Open portfolio." />
   </a>
   <p>
     <a href="https://mindedcode.github.io/Adarsh-Portfolio/">🚀 Portfolio</a>
