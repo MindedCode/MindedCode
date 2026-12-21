@@ -11,6 +11,9 @@
   </p>
 </div>
 
+<details>
+<summary>About Me — text version</summary>
+
 ## 👨‍💻 About Me
 
 I'm **Adarsh Kumar**, a Software CRM Engineer and Web Developer working on ERP, CRM and web interfaces.
@@ -20,6 +23,8 @@ I'm **Adarsh Kumar**, a Software CRM Engineer and Web Developer working on ERP, 
 - 🤝 Open to collaborating on **Web UI, Java & Python**
 - 💬 Ask me about **4QT ERP, MIS Reports & Firebase**
 - ⚡ I value detail-oriented, solution-focused work.
+
+</details>
 
 ## 🛠️ Technology & Tools
 
