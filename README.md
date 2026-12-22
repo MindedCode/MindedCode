@@ -1,70 +1,46 @@
 <div align="center">
-  <a href="https://mindedcode.github.io/Adarsh-Portfolio/">
-    <img src="./ocean-vortex.webp" width="100%" alt="MindedCode ocean vortex — open portfolio" />
-  </a>
-  <h1>Hi, I'm MindedCode</h1>
+  <img src="./ocean-vortex.webp" width="100%" alt="MindedCode ocean vortex" />
+  <h1>Hi 👋, I'm MindedCode</h1>
   <p>Software CRM Engineer · Web Developer · ERP &amp; MIS</p>
-  <p><img src="https://komarev.com/ghpvc/?username=mindedcode&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
+  <img src="https://komarev.com/ghpvc/?username=mindedcode&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <p>
-    <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="./icon-portfolio.svg" width="18" alt="" />&nbsp;Portfolio</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/MindedCode?tab=repositories"><img src="./icon-repositories.svg" width="18" alt="" />&nbsp;Repositories</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://buildbyadarsh.vercel.app"><img src="./icon-live.svg" width="18" alt="" />&nbsp;Live site</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://www.buymeacoffee.com/"><img src="./icon-coffee.svg" width="18" alt="" />&nbsp;Buy Me a Coffee</a>
+    <a href="https://mindedcode.github.io/Adarsh-Portfolio/">🚀 Portfolio</a> ·
+    <a href="https://github.com/MindedCode?tab=repositories">💻 Repositories</a> ·
+    <a href="https://buildbyadarsh.vercel.app">🌐 Live site</a>
   </p>
 </div>
 
-## About Me
+## 👨‍💻 About Me
 
-<img align="right" width="260" src="./about-vortex.svg" alt="" />
+<img align="right" width="240" src="./about-vortex.svg" alt="MindedCode" />
 
-I build **CRM, ERP and web interfaces** with a focus on practical, data-driven workflows.
-
-- Working with **4QT ERP, MIS, SQL and Firebase**
-- Exploring **Python, Web3 and advanced DSA**
-- Open to collaborating on **Java, Python and JavaScript** projects
+- 💼 CRM, ERP and web development
+- 🌱 Learning SQL, Python and Web3
+- 🤝 Open to Java and JavaScript projects
 
 <br clear="right" />
 
-## 🛠️ Technology & Tools
+## 🛠️ Tech Stack
 
-### ERP, CRM & Data
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-[![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
-[![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)](https://sheets.google.com/)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)](https://www.postgresql.org/docs/current/sql.html)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-
-**Business systems** · 4QT ERP · Farvision · MIS Reports
-
-### Languages & Web
-
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://dev.java/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-
-### Cloud & Development
-
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-[![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/)
-
----
+## 📊 GitHub Stats
 
 <div align="center">
-  <strong>Thanks for visiting my profile!</strong><br />
-  <a href="https://mindedcode.github.io/Adarsh-Portfolio/">Explore my portfolio →</a>
+  <img src="https://github-stats-extended.vercel.app/api?username=MindedCode&amp;theme=github_dark&amp;hide_border=true" width="48%" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MindedCode&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" width="40%" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=MindedCode&amp;theme=github-dark-blue&amp;hide_border=true" width="65%" alt="GitHub contribution streak" />
 </div>
+
+## ☕ Support
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/)
