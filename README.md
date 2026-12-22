@@ -1,9 +1,12 @@
 <div align="center">
   <a href="https://mindedcode.github.io/Adarsh-Portfolio/">
-    <img src="./ocean-vortex.webp" width="100%" alt="Animated dark ocean vortex. Open the MindedCode portfolio." />
+    <img src="./ocean-vortex.webp" width="100%" alt="Animated ocean vortex — MindedCode portfolio" />
   </a>
-  <h1>MindedCode</h1>
+  <h1>Hi there 👋, I'm MindedCode</h1>
   <p>Software CRM Engineer · Web Developer · ERP &amp; MIS</p>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=mindedcode&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  </p>
   <p>
     <a href="https://mindedcode.github.io/Adarsh-Portfolio/">🚀 Portfolio</a>
     &nbsp; · &nbsp;
@@ -17,15 +20,19 @@
 
 ## 👨‍💻 About Me
 
-I'm **MindedCode**, a Software CRM Engineer and Web Developer working on ERP, CRM and web interfaces.
+<a href="https://mindedcode.github.io/Adarsh-Portfolio/">
+  <img align="right" width="300" src="./gemini-vortex.svg" alt="MindedCode vortex — visit portfolio" />
+</a>
 
 - 🔭 Managing **ERP, CRM & Web UI projects**
-- 🌱 Learning **Advanced Excel, SQL & PostgreSQL**
-- 🤝 Open to collaborating on **Web UI, Java & Python**
-- 💬 Ask me about **4QT ERP, MIS Reports & Firebase**
-- ⚡ I value detail-oriented, solution-focused work.
+- 🌱 Learning **Advanced Excel, SQL, PostgreSQL and Web3 through Alchemy University**
+- 🐍 Exploring **Python** as a Java developer
+- 👯 Open to collaborating on **Java, Python and JavaScript** open-source projects
+- 🤝 Interested in help with **advanced Data Structures and Algorithms (DSA)**
+- 💬 Ask me about **4QT ERP, MIS Reports, CSS Flexbox and Grid, Firebase and implementation engineering**
+- ⚡ Fun fact **Doing something is better than doing nothing**
 
-<p align="center"><img src="./vortex-banner.svg" width="100%" alt="" /></p>
+<br clear="right" />
 
 ## 🛠️ Technology & Tools
 
@@ -48,6 +55,9 @@ I'm **MindedCode**, a Software CRM Engineer and Web Developer working on ERP, CR
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
 [![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
 ### Cloud & Development
 
