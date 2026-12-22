@@ -1,36 +1,30 @@
 <div align="center">
   <a href="https://mindedcode.github.io/Adarsh-Portfolio/">
-    <img src="./ocean-vortex.webp" width="100%" alt="Animated ocean vortex — MindedCode portfolio" />
+    <img src="./ocean-vortex.webp" width="100%" alt="MindedCode ocean vortex — open portfolio" />
   </a>
-  <h1>Hi there 👋, I'm MindedCode</h1>
+  <h1>Hi, I'm MindedCode</h1>
   <p>Software CRM Engineer · Web Developer · ERP &amp; MIS</p>
+  <p><img src="https://komarev.com/ghpvc/?username=mindedcode&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
   <p>
-    <img src="https://komarev.com/ghpvc/?username=mindedcode&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </p>
-  <p>
-    <a href="https://mindedcode.github.io/Adarsh-Portfolio/">🚀 Portfolio</a>
-    &nbsp; · &nbsp;
-    <a href="https://github.com/MindedCode?tab=repositories">💻 Repositories</a>
-    &nbsp; · &nbsp;
-    <a href="https://buildbyadarsh.vercel.app">🌐 Live site</a>
-    &nbsp; · &nbsp;
-    <a href="https://www.buymeacoffee.com/">☕ Buy Me a Coffee</a>
+    <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="./icon-portfolio.svg" width="18" alt="" />&nbsp;Portfolio</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/MindedCode?tab=repositories"><img src="./icon-repositories.svg" width="18" alt="" />&nbsp;Repositories</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://buildbyadarsh.vercel.app"><img src="./icon-live.svg" width="18" alt="" />&nbsp;Live site</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://www.buymeacoffee.com/"><img src="./icon-coffee.svg" width="18" alt="" />&nbsp;Buy Me a Coffee</a>
   </p>
 </div>
 
-## 👨‍💻 About Me
+## About Me
 
-<a href="https://mindedcode.github.io/Adarsh-Portfolio/">
-  <img align="right" width="300" src="./gemini-vortex.svg" alt="MindedCode vortex — visit portfolio" />
-</a>
+<img align="right" width="260" src="./about-vortex.svg" alt="" />
 
-- 🔭 Managing **ERP, CRM & Web UI projects**
-- 🌱 Learning **Advanced Excel, SQL, PostgreSQL and Web3 through Alchemy University**
-- 🐍 Exploring **Python** as a Java developer
-- 👯 Open to collaborating on **Java, Python and JavaScript** open-source projects
-- 🤝 Interested in help with **advanced Data Structures and Algorithms (DSA)**
-- 💬 Ask me about **4QT ERP, MIS Reports, CSS Flexbox and Grid, Firebase and implementation engineering**
-- ⚡ Fun fact **Doing something is better than doing nothing**
+I build **CRM, ERP and web interfaces** with a focus on practical, data-driven workflows.
+
+- Working with **4QT ERP, MIS, SQL and Firebase**
+- Exploring **Python, Web3 and advanced DSA**
+- Open to collaborating on **Java, Python and JavaScript** projects
 
 <br clear="right" />
 
