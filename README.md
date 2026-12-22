@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="./ocean-vortex.webp" width="100%" alt="MindedCode ocean vortex" />
   <h1>Hi 👋, I'm MindedCode</h1>
   <p>Software CRM Engineer · Web Developer · ERP &amp; MIS</p>
   <img src="https://komarev.com/ghpvc/?username=mindedcode&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
