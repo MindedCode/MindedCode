@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm MindedCode
 
-**Software CRM Engineer | Web Developer | ERP & Automation Enthusiast**
+**Software CRM Engineer | Web Developer | ERP & Automation Enthusiast ❤️**
 
 <p>
   <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
