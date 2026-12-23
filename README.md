@@ -35,7 +35,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Professinal Stack
 
 ### 🏢 ERP, CRM & Productivity
 <p align="left">
