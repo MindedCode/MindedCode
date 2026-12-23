@@ -2,7 +2,7 @@ name: Update Impressions Counter
 
 on:
   schedule:
-    - cron: '*/30 * * * *' # Har 30 minute mein auto-update
+    - cron: '*/10 * * * *' # Har 30 minute mein auto-update
   push:
     branches: [ main ]
     paths: [ 'README.md' ] # README.md edit karke commit karte hi turant update
