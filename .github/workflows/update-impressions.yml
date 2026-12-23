@@ -2,8 +2,11 @@ name: Update Impressions Counter
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # Har 6 ghante mein auto-update
-  workflow_dispatch:      # Manual run button enable karne ke liye
+    - cron: '*/30 * * * *' # Har 30 minute mein auto-update
+  push:
+    branches: [ main ]
+    paths: [ 'README.md' ] # README.md edit karke commit karte hi turant update
+  workflow_dispatch:       # Manual Run button enable karne ke liye
 
 permissions:
   contents: write
