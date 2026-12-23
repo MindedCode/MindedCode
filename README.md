@@ -1,5 +1,5 @@
-<!-- Header: Left-Aligned with Impressions Badge in Top-Right Corner -->
-<img align="right" src="./impressions.svg" height="30" alt="Impressions: 222" />
+<!-- Header: Left-Aligned with Custom Pill Impressions Badge in Top-Right Corner -->
+<img align="right" src="./impressions.svg" height="32" alt="Impressions" />
 
 # Hi 👋, I'm MindedCode
 
@@ -40,6 +40,7 @@
 ### 🏢 ERP, CRM & Productivity
 <p align="left">
   <img src="https://img.shields.io/badge/4QT_ERP-161b22?style=for-the-badge&logo=buffer&logoColor=38bdf8" alt="4QT ERP" />
+  <img src="https://img.shields.io/badge/Farvision-161b22?style=for-the-badge&logo=databricks&logoColor=38bdf8" alt="Farvision" />
   <img src="https://img.shields.io/badge/MIS_Reporting-161b22?style=for-the-badge&logo=chartdotjs&logoColor=38bdf8" alt="MIS Reporting" />
   <img src="https://img.shields.io/badge/Excel_(Pivot/AI)-161b22?style=for-the-badge&logo=microsoftexcel&logoColor=217346" alt="Excel" />
   <img src="https://img.shields.io/badge/MS_Word-161b22?style=for-the-badge&logo=microsoftword&logoColor=2b579a" alt="MS Word" />
