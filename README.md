@@ -49,7 +49,7 @@
 
 ### 💻 Technical & Databases
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,c,cpp,cs,dotnet,java,py,php,postgres,mysql,firebase,git&theme=dark&perline=8" height="48" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,c,cpp,cs,dotnet,java,py,php,postgres,mysql,firebase,git&theme=dark&perline=16" height="48" alt="Tech Stack Icons" />
 </p>
 <p align="left">
   <img src="https://img.shields.io/badge/Core_Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ed8b00" alt="Core Java" />
