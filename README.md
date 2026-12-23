@@ -20,14 +20,14 @@
 
 <br>
 
-<img align="right" width="400" src="./about-vortex.svg" alt="MindedCode" />
+<img align="right" width="380" src="./about-vortex.svg" alt="MindedCode" />
 
-- 🏢 **ERP & CRM:** 4QT Manager, Booking Ops & Customer Lifecycle
-- 📊 **Reporting:** MIS Dashboards, Excel (Pivot/AI) & Google Sheets
-- 💻 **Documentation:** MS Word, PowerPoint & Client Coordination
-- ⚙️ **Core Focus:** Workflow automation, data accuracy & clean UI
-- 🛠️ **Tech Base:** Java, SQL, PostgreSQL, HTML, CSS & Git
-- 🤝 **Open To:** ERP systems, web dev & process optimization
+- 🔭 **Currently working on:** Web apps & ERP automation
+- 🏢 **ERP & CRM:** 4QT Manager & Booking Ops
+- 📊 **Reporting:** MIS, Excel (Pivot/AI) & Sheets
+- 💻 **Docs:** Word, PPT & Client Support
+- ⚙️ **Focus:** Automation, accuracy & clean UI
+- 🤝 **Open To:** ERP systems & web dev
 
 <sub>⚡ *"Doing something is better than doing nothing."*</sub>
 
@@ -49,10 +49,14 @@
 
 ### 💻 Technical & Databases
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,py,js,react,mysql,postgres,firebase,git&theme=dark&perline=8" height="48" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,c,cpp,cs,dotnet,java,py,php,postgres,mysql,firebase,git&theme=dark&perline=8" height="48" alt="Tech Stack Icons" />
 </p>
 <p align="left">
+  <img src="https://img.shields.io/badge/Core_Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ed8b00" alt="Core Java" />
+  <img src="https://img.shields.io/badge/AngularJS-161b22?style=for-the-badge&logo=angular&logoColor=dd0031" alt="AngularJS" />
   <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logo=databricks&logoColor=38bdf8" alt="SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169e1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Oracle-161b22?style=for-the-badge&logo=oracle&logoColor=f80000" alt="Oracle" />
 </p>
 
 ---
