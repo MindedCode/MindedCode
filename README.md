@@ -35,7 +35,7 @@
 
 ---
 
-## 🛠️ Professinal Stack
+## 🛠️ Professional Stack
 
 ### 🏢 ERP, CRM & Productivity
 <p align="left">
@@ -47,16 +47,9 @@
   <img src="https://img.shields.io/badge/PowerPoint-161b22?style=for-the-badge&logo=microsoftpowerpoint&logoColor=d24726" alt="PowerPoint" />
 </p>
 
-### 💻 Technical & Databases
+### 💻 Technical, Databases & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,angular,c,cpp,cs,dotnet,java,py,php,postgres,mysql,firebase,git&theme=dark&perline=16" height="48" alt="Tech Stack Icons" />
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/Core_Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ed8b00" alt="Core Java" />
-  <img src="https://img.shields.io/badge/AngularJS-161b22?style=for-the-badge&logo=angular&logoColor=dd0031" alt="AngularJS" />
-  <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logo=databricks&logoColor=38bdf8" alt="SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169e1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Oracle-161b22?style=for-the-badge&logo=oracle&logoColor=f80000" alt="Oracle" />
+  <img src="https://skillicons.dev/icons?i=java,py,html,css,js,react,angular,php,c,cpp,cs,dotnet,postgres,mysql,firebase,git,vscode,idea,eclipse&theme=dark&perline=19" height="44" alt="Tech Stack Icons" />
 </p>
 
 ---
