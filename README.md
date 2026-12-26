@@ -1,18 +1,26 @@
-<!-- Header: Left-Aligned with Custom Pill Impressions Badge in Top-Right Corner -->
-<img align="right" src="./impressions.svg" height="32" alt="Impressions" />
+<!-- Header: Impressions Left, Content Right -->
+<img align="left" src="./impressions.svg" height="32" alt="Impressions" />
 
-# Hi 👋, I'm MindedCode
+<div align="right">
 
-**Software CRM Engineer | Web Developer | ERP & Automation Enthusiast ❤️**
+  <a href="https://github.com/MindedCode">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=100&color=38BDF8&right=true&width=435&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+MindedCode" alt="Hi, I'm MindedCode" />
+  </a>
 
-<p>
-  <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Repositories" /></a>
-  <a href="https://buildbyadarsh.vercel.app"><img src="https://img.shields.io/badge/Live_Site-161b22?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Live Site" /></a>
-  <a href="mailto:work.kadarsh@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Me" /></a>
-</p>
+  <p align="right">
+    <b>Software CRM Engineer | Web Developer | ERP &amp; Automation Enthusiast ❤️</b>
+  </p>
 
-<br clear="right" />
+  <p align="right">
+    <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Repositories" /></a>
+    <a href="https://buildbyadarsh.vercel.app"><img src="https://img.shields.io/badge/Live_Site-161b22?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Live Site" /></a>
+    <a href="mailto:work.kadarsh@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Me" /></a>
+  </p>
+
+</div>
+
+<!-- <br clear="left" /> -->
 
 ---
 
