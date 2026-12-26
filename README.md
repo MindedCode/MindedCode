@@ -20,9 +20,11 @@
 
 </div>
 
-<br clear="left" />
+<!-- <br clear="left" /> -->
 
----
+<img src="https://img.shields.io/badge/-%20-38bdf8?style=for-the-badge" width="100%" height="3" alt="divider" />
+
+<!-- --- -->
 
 ## 👨‍💻 About Me
 
