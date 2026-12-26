@@ -1,18 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="58" viewBox="0 0 440 58">
   <defs>
-    <filter id="neon-glow" x="-30%" y="-50%" width="160%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="blur1" />
-      <feGaussianBlur stdDeviation="8" result="blur2" />
+    <filter id="soft-glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
       <feMerge>
-        <feMergeNode in="blur2" />
-        <feMergeNode in="blur1" />
+        <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
   </defs>
 
-  <text x="430" y="40" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="36" font-weight="800" fill="#ffffff">
-    Hi <tspan font-size="32">👋</tspan>, I'm 
-    <tspan fill="#38bdf8" filter="url(#neon-glow)">MindedCode</tspan>
+  <text x="430" y="40" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700" fill="#ffffff">
+    Hi <tspan font-size="30">👋</tspan>, I'm 
+    <tspan fill="#38bdf8" filter="url(#soft-glow)">MindedCode</tspan>
   </text>
 </svg>
