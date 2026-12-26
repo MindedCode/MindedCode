@@ -1,30 +1,26 @@
-<!-- Header: Impressions Left, Content Right -->
-<img align="left" src="./impressions.svg" height="32" alt="Impressions" />
+<!-- Header: Impressions Right, Everything Else Left-Aligned -->
+<img align="right" src="./impressions.svg" height="32" alt="Impressions" />
 
-<div align="right">
+<div align="left">
 
-  <a href="https://github.com/MindedCode">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=100&color=38BDF8&right=true&width=435&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+MindedCode" alt="Hi, I'm MindedCode" />
-  </a>
+  <img src="./header-title.svg" height="48" alt="Hi, I'm MindedCode" />
 
-  <p align="right">
-    <b>Software CRM Engineer | Web Developer | ERP &amp; Automation Enthusiast ❤️</b>
-  </p>
+  <br />
 
-  <p align="right">
-    <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=flat&logo=githubpages&logoColor=white" height="28" alt="Portfolio" /></a>
-    <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=flat&logo=github&logoColor=38bdf8" height="28" alt="Repositories" /></a>
-    <a href="https://buildbyadarsh.vercel.app"><img src="https://img.shields.io/badge/Live_Site-161b22?style=flat&logo=vercel&logoColor=38bdf8" height="28" alt="Live Site" /></a>
-    <a href="mailto:work.kadarsh@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161b22?style=flat&logo=gmail&logoColor=EA4335" height="28" alt="Email Me" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=20&duration=2600&pause=900&color=E6EDF3&center=false&vCenter=true&width=500&height=34&lines=Software+CRM+Engineer+%E2%9D%A4%EF%B8%8F;Web+Developer+%E2%9D%A4%EF%B8%8F;ERP+%26+Automation+Enthusiast+%E2%9D%A4%EF%B8%8F" alt="Software CRM Engineer | Web Developer | ERP & Automation Enthusiast" />
+
+  <p align="left">
+    <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="./btn-portfolio.svg" height="32" alt="Portfolio" /></a>
+    <a href="https://github.com/MindedCode?tab=repositories"><img src="./btn-repos.svg" height="32" alt="Repositories" /></a>
+    <a href="https://buildbyadarsh.vercel.app"><img src="./btn-live.svg" height="32" alt="Live Site" /></a>
+    <a href="mailto:work.kadarsh@gmail.com"><img src="./btn-email.svg" height="32" alt="Email Me" /></a>
   </p>
 
 </div>
 
-<!-- <br clear="left" /> -->
+<br clear="right" />
 
 <img src="https://img.shields.io/badge/-%20-38bdf8?style=for-the-badge" width="100%" height="3" alt="divider" />
-
-<!-- --- -->
 
 ## 👨‍💻 About Me
 
@@ -78,9 +74,9 @@
 ## ☕ Support & Connect
 
 <p align="left">
-  <a href="https://www.buymeacoffee.com/"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
-  <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Star_My_Repos-161b22?style=for-the-badge&logo=github&logoColor=f59e0b" alt="Star My Repos" /></a>
-  <a href="https://github.com/MindedCode"><img src="https://img.shields.io/badge/Follow_on_GitHub-161b22?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Follow on GitHub" /></a>
+  <a href="https://www.buymeacoffee.com/"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" height="28" alt="Buy Me a Coffee" /></a>
+  <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Star_My_Repos-161b22?style=flat&logo=github&logoColor=f59e0b" height="28" alt="Star My Repos" /></a>
+  <a href="https://github.com/MindedCode"><img src="https://img.shields.io/badge/Follow_on_GitHub-161b22?style=flat&logo=github&logoColor=38bdf8" height="28" alt="Follow on GitHub" /></a>
 </p>
 
 <br />
