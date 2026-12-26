@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="58" viewBox="0 0 440 58">
   <defs>
-    <filter id="soft-glow" x="-20%" y="-40%" width="140%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
+    
+    <filter id="clean-glow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="1.4" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -9,8 +10,12 @@
     </filter>
   </defs>
 
-  <text x="430" y="40" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="700" fill="#ffffff">
-    Hi <tspan font-size="30">👋</tspan>, I'm 
-    <tspan fill="#38bdf8" filter="url(#soft-glow)">MindedCode</tspan>
+  <text x="430" y="40" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="600" fill="#ffffff">
+    Hi 
+    <tspan font-size="31">
+      <animateTransform attributeName="transform" type="rotate" values="0 130 35; 18 130 35; -10 130 35; 16 130 35; 0 130 35; 0 130 35" keyTimes="0; 0.15; 0.3; 0.45; 0.6; 1" dur="2.2s" repeatCount="indefinite" />
+      👋
+    </tspan>, I'm 
+    <tspan fill="#38bdf8" filter="url(#clean-glow)">MindedCode</tspan>
   </text>
 </svg>
