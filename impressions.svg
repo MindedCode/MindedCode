@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="32" viewBox="0 0 168 32">
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="32" viewBox="0 0 176 32">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0d1117" />
@@ -8,14 +8,29 @@
       <stop offset="0%" stop-color="#38bdf8" />
       <stop offset="100%" stop-color="#0ea5e9" />
     </linearGradient>
+    
+    <filter id="dot-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
   
-  <rect x="0.75" y="0.75" width="166.5" height="30.5" rx="6" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
+  <rect x="0.75" y="0.75" width="174.5" height="30.5" rx="6" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1" />
 
   
-  <circle cx="16" cy="16" r="3.2" fill="#38bdf8">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  <circle cx="16" cy="16" r="3.2" fill="none" stroke="#38bdf8" stroke-width="1.4">
+    <animate attributeName="r" values="3.2; 9; 3.2" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.9; 0; 0" dur="2s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <circle cx="16" cy="16" r="3.2" fill="#38bdf8" filter="url(#dot-glow)">
+    <animate attributeName="r" values="2.8; 4.2; 2.8" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.85; 1; 0.85" dur="2s" repeatCount="indefinite" />
   </circle>
 
   
@@ -25,5 +40,5 @@
   <line x1="118" y1="7" x2="118" y2="25" stroke="#30363d" stroke-width="1" />
 
   
-  <text x="142" y="20" text-anchor="middle" fill="url(#accent)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700">240</text>
+  <text x="146" y="20" text-anchor="middle" fill="url(#accent)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700">1000</text>
 </svg>
