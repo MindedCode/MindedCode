@@ -4,7 +4,7 @@
 <div align="right">
 
   <a href="https://github.com/MindedCode">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=5000&color=38BDF8&right=true&width=435&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+MindedCode" alt="Hi, I'm MindedCode" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=100&color=38BDF8&right=true&width=435&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+MindedCode" alt="Hi, I'm MindedCode" />
   </a>
 
   <p align="right">
@@ -12,10 +12,10 @@
   </p>
 
   <p align="right">
-    <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=plastic&logo=githubpages&logoColor=white" height="28" alt="Portfolio" /></a>
-    <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=plastic&logo=github&logoColor=38bdf8" height="28" alt="Repositories" /></a>
-    <a href="https://buildbyadarsh.vercel.app"><img src="https://img.shields.io/badge/Live_Site-161b22?style=plastic&logo=vercel&logoColor=38bdf8" height="28" alt="Live Site" /></a>
-    <a href="mailto:work.kadarsh@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161b22?style=plastic&logo=gmail&logoColor=EA4335" height="28" alt="Email Me" /></a>
+    <a href="https://mindedcode.github.io/Adarsh-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=flat&logo=githubpages&logoColor=white" height="28" alt="Portfolio" /></a>
+    <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161b22?style=flat&logo=github&logoColor=38bdf8" height="28" alt="Repositories" /></a>
+    <a href="https://buildbyadarsh.vercel.app"><img src="https://img.shields.io/badge/Live_Site-161b22?style=flat&logo=vercel&logoColor=38bdf8" height="28" alt="Live Site" /></a>
+    <a href="mailto:work.kadarsh@gmail.com"><img src="https://img.shields.io/badge/Email_Me-161b22?style=flat&logo=gmail&logoColor=EA4335" height="28" alt="Email Me" /></a>
   </p>
 
 </div>
@@ -28,7 +28,7 @@
 
 <br>
 
-<img align="right"  height ="10" width="380" src="./about-vortex.svg" alt="MindedCode" />
+<img align="right" width="380" src="./about-vortex.svg" alt="MindedCode" />
 
 - 🔭 **Currently working on:** Web apps & ERP automation
 - 🏢 **ERP & CRM:** 4QT Manager & Booking Ops
@@ -47,12 +47,12 @@
 
 ### 🏢 ERP, CRM & Productivity
 <p align="left">
-  <img src="https://img.shields.io/badge/4QT_ERP-161b22?style=plastic&logo=buffer&logoColor=38bdf8" height="28" alt="4QT ERP" />
-  <img src="https://img.shields.io/badge/Farvision-161b22?style=plastic&logo=databricks&logoColor=38bdf8" height="28" alt="Farvision" />
-  <img src="https://img.shields.io/badge/MIS_Reporting-161b22?style=plastic&logo=chartdotjs&logoColor=38bdf8" height="28" alt="MIS Reporting" />
-  <img src="https://img.shields.io/badge/Excel_(Pivot/AI)-161b22?style=plastic&logo=microsoftexcel&logoColor=217346" height="28" alt="Excel" />
-  <img src="https://img.shields.io/badge/MS_Word-161b22?style=plastic&logo=microsoftword&logoColor=2b579a" height="28" alt="MS Word" />
-  <img src="https://img.shields.io/badge/PowerPoint-161b22?style=plastic&logo=microsoftpowerpoint&logoColor=d24726" height="28" alt="PowerPoint" />
+  <img src="https://img.shields.io/badge/4QT_ERP-161b22?style=for-the-badge&logo=buffer&logoColor=38bdf8" alt="4QT ERP" />
+  <img src="https://img.shields.io/badge/Farvision-161b22?style=for-the-badge&logo=databricks&logoColor=38bdf8" alt="Farvision" />
+  <img src="https://img.shields.io/badge/MIS_Reporting-161b22?style=for-the-badge&logo=chartdotjs&logoColor=38bdf8" alt="MIS Reporting" />
+  <img src="https://img.shields.io/badge/Excel_(Pivot/AI)-161b22?style=for-the-badge&logo=microsoftexcel&logoColor=217346" alt="Excel" />
+  <img src="https://img.shields.io/badge/MS_Word-161b22?style=for-the-badge&logo=microsoftword&logoColor=2b579a" alt="MS Word" />
+  <img src="https://img.shields.io/badge/PowerPoint-161b22?style=for-the-badge&logo=microsoftpowerpoint&logoColor=d24726" alt="PowerPoint" />
 </p>
 
 ### 💻 Technical, Databases & Tools
@@ -76,9 +76,9 @@
 ## ☕ Support & Connect
 
 <p align="left">
-  <a href="https://www.buymeacoffee.com/"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=plastic&logo=buy-me-a-coffee&logoColor=black" height="28" alt="Buy Me a Coffee" /></a>
-  <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Star_My_Repos-161b22?style=plastic&logo=github&logoColor=f59e0b" height="28" alt="Star My Repos" /></a>
-  <a href="https://github.com/MindedCode"><img src="https://img.shields.io/badge/Follow_on_GitHub-161b22?style=plastic&logo=github&logoColor=38bdf8" height="28" alt="Follow on GitHub" /></a>
+  <a href="https://www.buymeacoffee.com/"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+  <a href="https://github.com/MindedCode?tab=repositories"><img src="https://img.shields.io/badge/Star_My_Repos-161b22?style=for-the-badge&logo=github&logoColor=f59e0b" alt="Star My Repos" /></a>
+  <a href="https://github.com/MindedCode"><img src="https://img.shields.io/badge/Follow_on_GitHub-161b22?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Follow on GitHub" /></a>
 </p>
 
 <br />
